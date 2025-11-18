@@ -28,7 +28,7 @@ Model Context Protocol (MCP) kullanarak Gmail ile etkileşime geçen akıllı ma
 
 ### 1. Repoyu Klonla
 ```bash
-git clone https://github.com/KULLANICI_ADIN/mcp-gmail-summarizer.git
+git clone https://github.com/hasanoz07/mcp-gmail-summarizer.git
 cd mcp-gmail-summarizer
 ```
 
@@ -77,9 +77,9 @@ nano ~/Library/Application\ Support/Claude/claude_desktop_config.json
 {
   "mcpServers": {
     "gmail-summarizer": {
-      "command": "/TAM/YOL/mcp-gmail-summarizer/venv/bin/python3",
+      "command": "/PATH/mcp-gmail-summarizer/venv/bin/python3",
       "args": [
-        "/TAM/YOL/mcp-gmail-summarizer/gmail_mcp_server.py"
+        "/PATH/mcp-gmail-summarizer/gmail_mcp_server.py"
       ]
     }
   }
